@@ -1,0 +1,337 @@
+// import file to font app
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700&display=swap");
+
+// import file to media cwery
+@import "_breakpoints.scss";
+
+// import create Custom-Scrollbars-&-Selection-color
+@import "_Custom-Scrollbars-&-Selection-color.scss";
+
+// import containerScreen
+@import "_containerScreen.scss";
+/*! start variables*/
+
+$colorNormal: #ffffff;
+$colorHeading: black;
+$colorSubheading: #a1a1a1;
+
+/*! end variables*/
+/*! start Global Rules*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  line-height: 1.15;
+}
+body {
+  font-family: "League Spartan", sans-serif;
+}
+
+/*! end Global Rules*/
+/*! start code */
+/*! grid item */
+.app {
+  overflow-x: hidden;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: -0.06rem;
+  color: $colorHeading;
+  height: 100vh;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: 55% 10% 35%;
+  grid-auto-rows: 30rem;
+  /*! 1th grid item */
+  header {
+    grid-column: 1 / 8;
+    grid-row: 1 / 3;
+    background: url(../images/desktop-image-hero-1.jpg) no-repeat center;
+    background-size: cover;
+    nav {
+      background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.4),
+        30%,
+        transparent
+      );
+      display: flex;
+      align-items: center;
+      padding: 50px 60px;
+      .burger {
+        display: none;
+      }
+      .close {
+        display: none;
+      }
+      .logo {
+        margin-right: 60px;
+        display: flex;
+      }
+      ul {
+        list-style-type: none;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        li {
+          position: relative;
+          a {
+            color: $colorNormal;
+            text-transform: lowercase;
+            text-decoration: none;
+            &::before {
+              content: "";
+              position: absolute;
+              height: 1px;
+              width: 0;
+              bottom: -5px;
+              left: 0;
+              background-color: $colorHeading;
+              transition: width 0.2s ease-in;
+            }
+            &:hover::before {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+  /*! 2th grid item */
+  .section-hero {
+    grid-column: 8 / 13;
+    grid-row: 1 / 2;
+    place-self: center;
+    width: 70%;
+    .heading-hero {
+      font: {
+        size: 40px;
+        weight: 600;
+      }
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+    .subheading-hero {
+      font: {
+        size: 14px;
+        weight: 400;
+      }
+      color: $colorSubheading;
+    }
+    .shop-hero {
+      outline: none;
+      border: none;
+      background-color: inherit;
+      color: inherit;
+      margin-top: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      transition: color 1s;
+      .shop-hero-text {
+        font: {
+          size: 14px;
+          weight: 500;
+        }
+        text-transform: uppercase;
+        letter-spacing: 8px;
+        margin-right: 20px;
+      }
+      .shop-hero-arrow {
+        transition: 1s;
+      }
+      &:hover {
+        color: $colorSubheading;
+        fill: $colorSubheading;
+        .shop-hero-arrow {
+          transform: translateX(20px);
+          transition: 1s;
+        }
+      }
+    }
+  }
+  /*! 3th grid item */
+  .btn-pack {
+    grid-column: 8 / 10;
+    grid-row: 2 / 3;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    .btn-left,
+    .btn-right {
+      outline-style: none;
+      border: none;
+      color: inherit;
+      background-color: $colorHeading;
+      cursor: pointer;
+    }
+  }
+  /*! 4th grid item */
+  .img-dark {
+    grid-column: 1 / 4;
+    grid-row: 3 / 4;
+    background-image: url(../images/image-about-dark.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  /*! 5th grid item */
+  .section-about {
+    grid-column: 4 / 10;
+    grid-row: 3 / 4;
+    place-self: center;
+    width: 80%;
+    .heading-about {
+      font: {
+        size: 16px;
+        weight: 700;
+      }
+      text-transform: uppercase;
+      letter-spacing: 6px;
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+    .subheading-about {
+      font: {
+        size: 14px;
+        weight: 400;
+      }
+      color: $colorSubheading;
+    }
+  }
+  /*! 6th grid item */
+  .img-light {
+    grid-column: 10 / 13;
+    grid-row: 3 / 4;
+    background-image: url(../images/image-about-light.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  /*! start Attribution */
+  .attribution {
+    grid-column: 5 / 10;
+    grid-row: 3/4;
+    color: $colorHeading;
+    margin-block: 270px auto;
+    letter-spacing: 2px;
+    font: {
+      size: 14px;
+      weight: 600;
+    }
+    a {
+      letter-spacing: normal;
+      text-decoration: none;
+      text-transform: capitalize;
+      color: $colorSubheading;
+      font: {
+        size: 12px;
+        weight: 400;
+      }
+      white-space: nowrap;
+      &:hover::after {
+        font-family: "Font Awesome 6 Free";
+        font-weight: 600;
+        content: "\f0a9";
+        font-size: 12px;
+        padding: 0 8px;
+        text-align: center;
+      }
+    }
+    @include media("<=400px") {
+      line-height: 2;
+    }
+  }
+  /*! style other screens  */
+  @include media("<=tablet") {
+    grid-template-rows: 55% 10% min-content 35rem min-content 35rem;
+    header {
+      grid-column: 1 / 13;
+      grid-row: 1 / 3;
+      nav {
+        justify-content: space-between;
+        .burger {
+          display: flex;
+          cursor: pointer;
+        }
+        .logo {
+          margin: 0 auto;
+        }
+        ul {
+          display: none;
+        }
+      }
+      .nav-active {
+        background: $colorNormal;
+        .burger {
+          display: none;
+        }
+        .close {
+          display: flex;
+          cursor: pointer;
+        }
+        .logo {
+          display: none;
+        }
+        ul {
+          display: flex;
+          li {
+            a {
+              color: $colorHeading;
+            }
+          }
+        }
+      }
+    }
+    .section-hero {
+      padding-top: 60px;
+      grid-column: 1 / 13;
+      grid-row: 3 / 4;
+    }
+    .btn-pack {
+      grid-column: 10 / 13;
+      grid-row: 2 / 3;
+    }
+    .img-dark {
+      grid-column: 1 / 13;
+      grid-row: 4 / 5;
+      background-size: contain;
+    }
+    .section-about {
+      grid-column: 1 / 13;
+      grid-row: 5 / 6;
+    }
+    .img-light {
+      grid-column: 1 / 13;
+      grid-row: 6 / 7;
+      background-size: contain;
+    }
+    .attribution {
+      grid-column: 1 / 13;
+      grid-row: 6 / 7;
+      margin: 20px auto;
+      margin-block: 520px auto;
+    }
+  }
+  @include media("<=400px") {
+    header {
+      .nav-active {
+        padding: 50px 30px;
+        ul {
+          gap: 12px;
+        }
+      }
+    }
+    .attribution {
+      margin-left: 4px;
+      margin-block: 400px auto;
+    }
+  }
+}
+
+/*! end code */

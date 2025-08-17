@@ -1,0 +1,377 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700&display=swap");
+/**
+*
+* Testing
+*
+**/
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  width: 10px;
+  background-color: #e9e9e9;
+  border-left: 0 solid #ffffff;
+  border-right: 0 solid #ffffff;
+  margin-block: 3px;
+  border-radius: 50px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #a1a1a1;
+  width: 15% !important;
+  height: 15% !important;
+  border-radius: 50px;
+}
+
+::-webkit-scrollbar:hover {
+  cursor: pointer;
+}
+
+::-moz-selection {
+  /* code for firefox */
+  color: #ffffff;
+  background-color: #a1a1a1;
+}
+
+::selection {
+  /* code for firefox */
+  color: #ffffff;
+  background-color: #a1a1a1;
+}
+
+/* end variables */
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  /*small*/
+  /* tablet */
+  /* Medium */
+  /* desktop  */
+}
+@media (min-width: 577px) {
+  .container {
+    width: 550px;
+  }
+}
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1300px) {
+  .container {
+    width: 1170px;
+  }
+}
+
+/*! start variables*/
+/*! end variables*/
+/*! start Global Rules*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  line-height: 1.15;
+}
+
+body {
+  font-family: "League Spartan", sans-serif;
+}
+
+/*! end Global Rules*/
+/*! start code */
+/*! grid item */
+.app {
+  overflow-x: hidden;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: -0.06rem;
+  color: black;
+  height: 100vh;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: 55% 10% 35%;
+  grid-auto-rows: 30rem;
+  /*! 1th grid item */
+  /*! 2th grid item */
+  /*! 3th grid item */
+  /*! 4th grid item */
+  /*! 5th grid item */
+  /*! 6th grid item */
+  /*! start Attribution */
+  /*! style other screens  */
+}
+.app header {
+  grid-column: 1/8;
+  grid-row: 1/3;
+  background: url(../images/desktop-image-hero-1.jpg) no-repeat center;
+  background-size: cover;
+}
+.app header nav {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), 30%, transparent);
+  display: flex;
+  align-items: center;
+  padding: 50px 60px;
+}
+.app header nav .burger {
+  display: none;
+}
+.app header nav .close {
+  display: none;
+}
+.app header nav .logo {
+  margin-right: 60px;
+  display: flex;
+}
+.app header nav ul {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.app header nav ul li {
+  position: relative;
+}
+.app header nav ul li a {
+  color: #ffffff;
+  text-transform: lowercase;
+  text-decoration: none;
+}
+.app header nav ul li a::before {
+  content: "";
+  position: absolute;
+  height: 1px;
+  width: 0;
+  bottom: -5px;
+  left: 0;
+  background-color: black;
+  transition: width 0.2s ease-in;
+}
+.app header nav ul li a:hover::before {
+  width: 100%;
+}
+.app .section-hero {
+  grid-column: 8/13;
+  grid-row: 1/2;
+  place-self: center;
+  width: 70%;
+}
+.app .section-hero .heading-hero {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+.app .section-hero .subheading-hero {
+  font-size: 14px;
+  font-weight: 400;
+  color: #a1a1a1;
+}
+.app .section-hero .shop-hero {
+  outline: none;
+  border: none;
+  background-color: inherit;
+  color: inherit;
+  margin-top: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: color 1s;
+}
+.app .section-hero .shop-hero .shop-hero-text {
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  margin-right: 20px;
+}
+.app .section-hero .shop-hero .shop-hero-arrow {
+  transition: 1s;
+}
+.app .section-hero .shop-hero:hover {
+  color: #a1a1a1;
+  fill: #a1a1a1;
+}
+.app .section-hero .shop-hero:hover .shop-hero-arrow {
+  transform: translateX(20px);
+  transition: 1s;
+}
+.app .btn-pack {
+  grid-column: 8/10;
+  grid-row: 2/3;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.app .btn-pack .btn-left,
+.app .btn-pack .btn-right {
+  outline-style: none;
+  border: none;
+  color: inherit;
+  background-color: black;
+  cursor: pointer;
+}
+.app .img-dark {
+  grid-column: 1/4;
+  grid-row: 3/4;
+  background-image: url(../images/image-about-dark.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.app .section-about {
+  grid-column: 4/10;
+  grid-row: 3/4;
+  place-self: center;
+  width: 80%;
+}
+.app .section-about .heading-about {
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 6px;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+.app .section-about .subheading-about {
+  font-size: 14px;
+  font-weight: 400;
+  color: #a1a1a1;
+}
+.app .img-light {
+  grid-column: 10/13;
+  grid-row: 3/4;
+  background-image: url(../images/image-about-light.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.app .attribution {
+  grid-column: 5/10;
+  grid-row: 3/4;
+  color: black;
+  margin-block: 270px auto;
+  letter-spacing: 2px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.app .attribution a {
+  letter-spacing: normal;
+  text-decoration: none;
+  text-transform: capitalize;
+  color: #a1a1a1;
+  font-size: 12px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.app .attribution a:hover::after {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 600;
+  content: "\f0a9";
+  font-size: 12px;
+  padding: 0 8px;
+  text-align: center;
+}
+@media (max-width: 400px) {
+  .app .attribution {
+    line-height: 2;
+  }
+}
+@media (max-width: 768px) {
+  .app {
+    grid-template-rows: 55% 10% min-content 35rem min-content 35rem;
+  }
+  .app header {
+    grid-column: 1/13;
+    grid-row: 1/3;
+  }
+  .app header nav {
+    justify-content: space-between;
+  }
+  .app header nav .burger {
+    display: flex;
+    cursor: pointer;
+  }
+  .app header nav .logo {
+    margin: 0 auto;
+  }
+  .app header nav ul {
+    display: none;
+  }
+  .app header .nav-active {
+    background: #ffffff;
+  }
+  .app header .nav-active .burger {
+    display: none;
+  }
+  .app header .nav-active .close {
+    display: flex;
+    cursor: pointer;
+  }
+  .app header .nav-active .logo {
+    display: none;
+  }
+  .app header .nav-active ul {
+    display: flex;
+  }
+  .app header .nav-active ul li a {
+    color: black;
+  }
+  .app .section-hero {
+    padding-top: 60px;
+    grid-column: 1/13;
+    grid-row: 3/4;
+  }
+  .app .btn-pack {
+    grid-column: 10/13;
+    grid-row: 2/3;
+  }
+  .app .img-dark {
+    grid-column: 1/13;
+    grid-row: 4/5;
+    background-size: contain;
+  }
+  .app .section-about {
+    grid-column: 1/13;
+    grid-row: 5/6;
+  }
+  .app .img-light {
+    grid-column: 1/13;
+    grid-row: 6/7;
+    background-size: contain;
+  }
+  .app .attribution {
+    grid-column: 1/13;
+    grid-row: 6/7;
+    margin: 20px auto;
+    margin-block: 520px auto;
+  }
+}
+@media (max-width: 400px) {
+  .app header .nav-active {
+    padding: 50px 30px;
+  }
+  .app header .nav-active ul {
+    gap: 12px;
+  }
+  .app .attribution {
+    margin-left: 4px;
+    margin-block: 400px auto;
+  }
+}
+
+/*! end code *//*# sourceMappingURL=style.css.map */
